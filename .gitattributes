@@ -1,0 +1,2 @@
+Blockchain-Land-Record-V2_D_READY_NEW/data/gis/raw/district_nwic_geojson.zip filter=lfs diff=lfs merge=lfs -text
+Blockchain-Land-Record-V2_D_READY_NEW/data/gis/raw/nwic-districts/district_nwic.GeoJSON filter=lfs diff=lfs merge=lfs -text
